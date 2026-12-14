@@ -1,0 +1,16 @@
+# Java build files
+bin/
+build/
+target/
+
+# Eclipse temporary files
+.metadata/
+
+# Tomcat
+tmp/
+work/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
